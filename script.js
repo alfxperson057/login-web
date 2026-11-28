@@ -517,11 +517,45 @@ document.addEventListener("DOMContentLoaded", () => {
     });
   }
 
+  // Validasi: kolom wajib diisi sebelum lanjut
+  function markFieldInvalid(inputEl, errorTextEl) {
+    const wrapper = inputEl.closest(".input-wrapper");
+    wrapper.classList.add("input-invalid");
+    if (errorTextEl) errorTextEl.classList.remove("hidden");
+    gsap.fromTo(wrapper, { x: -6 }, { x: 0, duration: 0.4, ease: "elastic.out(1, 0.3)", clearProps: "x" });
+    inputEl.addEventListener("input", () => {
+      wrapper.classList.remove("input-invalid");
+      if (errorTextEl) errorTextEl.classList.add("hidden");
+    }, { once: true });
+  }
+
+  function validateLoginFields() {
+    const userInput = document.getElementById("userField");
+    const passInput = document.getElementById("passField");
+    const userError = document.getElementById("userFieldError");
+    const passError = document.getElementById("passFieldError");
+    let valid = true;
+
+    if (!userInput.value.trim()) {
+      markFieldInvalid(userInput, userError);
+      valid = false;
+    }
+    if (!passInput.value.trim()) {
+      markFieldInvalid(passInput, passError);
+      valid = false;
+    }
+    return valid;
+  }
+
   // Submit Button
   submitBtn.addEventListener("click", (e) => {
     e.preventDefault();
     if (!isOn) {
       performSimulatedPull();
+      return;
+    }
+
+    if (!validateLoginFields()) {
       return;
     }
 
