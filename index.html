@@ -4,7 +4,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Interactive Lamp Login | @coding.stella</title>
+  <title>Login Web</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
@@ -254,19 +254,20 @@
         <form class="auth-form" id="authForm" autocomplete="off" onsubmit="return false;">
 
           <div class="form-group">
-            <label for="userField">Username</label>
+            <label for="userField">E-mail</label>
             <div class="input-wrapper">
               <svg class="field-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
                 <circle cx="12" cy="7" r="4"></circle>
               </svg>
-              <input type="text" id="userField" placeholder="Enter username" required />
+              <input type="text" id="userField" placeholder="Enter E-mail" required />
             </div>
+            <span class="field-error-text hidden" id="userFieldError">Isi dulu kolom ini</span>
           </div>
 
           <div class="form-group">
             <div class="label-row">
-              <label for="passField">Nomor Telepon</label>
+              <label for="passField">Password</label>
               <a href="#" class="forgot-link" id="forgotLink">Forgot?</a>
             </div>
             <div class="input-wrapper">
@@ -274,7 +275,7 @@
                 <rect x="3" y="11" width="18" height="11" rx="2" ry="2"></rect>
                 <path d="M7 11V7a5 5 0 0 1 10 0v4"></path>
               </svg>
-              <input type="password" id="passField" placeholder="Masukkan nomor telepon" required />
+              <input type="password" id="passField" placeholder="Enter password" required />
               <button type="button" class="eye-toggle" id="eyeToggle" aria-label="Toggle password visibility">
                 <svg class="eye-icon eye-show" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                   <path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z"></path>
@@ -289,6 +290,7 @@
                 </svg>
               </button>
             </div>
+            <span class="field-error-text hidden" id="passFieldError">Isi dulu kolom ini</span>
           </div>
 
           <div class="options-row">
