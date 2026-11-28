@@ -655,6 +655,20 @@ body[data-on="false"] .bulb-filament {
   box-shadow: 0 0 0 3px var(--lamp-focus-glow);
 }
 
+/* Validasi: kolom wajib diisi */
+.input-wrapper.input-invalid {
+  border-color: #ff4d4d;
+  box-shadow: 0 0 0 3px rgba(255, 77, 77, 0.18);
+}
+
+.field-error-text {
+  display: block;
+  margin-top: 0.4rem;
+  font-size: 0.76rem;
+  font-weight: 500;
+  color: #ff4d4d;
+}
+
 .field-icon {
   position: absolute;
   left: 15px;
