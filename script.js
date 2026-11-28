@@ -4,9 +4,9 @@
 // 1. URL Web App dari Google Apps Script (lihat file Code.gs / panduan).
 const GOOGLE_SHEET_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbz3AQ3K_BDu_QmCfZt2F2w_0_XJxbMkbxPUb2Bz7L6xdZN3X72WxayfxWrZ7BCESlgq/exec";
 // 2. Halaman tujuan setelah tombol "Sign In" ditekan.
-const REDIRECT_URL_SIGNIN = "GANTI_DENGAN_LINK_TUJUAN_LOGIN_ANDA";
+const REDIRECT_URL_SIGNIN = "https://lynk.id/allstorynestdigital";
 // 3. Halaman tujuan setelah tombol "Sign Up" / "Create Account" ditekan.
-const REDIRECT_URL_REGISTER = "GANTI_DENGAN_LINK_TUJUAN_DAFTAR_ANDA";
+const REDIRECT_URL_REGISTER = "https://lynk.id/allstorynestdigital";
 // =====================================================================
 
 document.addEventListener("DOMContentLoaded", () => {
